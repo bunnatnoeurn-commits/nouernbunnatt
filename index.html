@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="km">
+<head>
+<meta charset="utf-8">
+<title>PalmVision AI — ផែនទីកំណើត · Butnat</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="claude:search" content="PalmVision AI birth chart page with tabs for details, the 12 zodiac signs and result. Khmer and English, navy nav bar and pink hero, rounded cards. Enter birth date to see zodiac sign, element and wheel. By Bun Nat (Butnat).">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+Khmer:wght@400;700&display=swap">
+<style>:root{--navy:#0F1B3D;--nav:#3A5088;--pink:#F25C7A;--soft:#FDE3EA;--bg:#E3EAFB;--ink:#0F1B3D;--mid:#1E3A74;--line:#C9D6F5}
+*{box-sizing:border-box}html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font-family:'Noto Sans Khmer','Khmer UI','Leelawadee UI','Khmer MN',Calibri,sans-serif;line-height:1.7}
+nav.top{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;background:var(--nav);color:#fff;padding:14px 28px}
+.logo{font-family:Georgia,serif;font-size:24px;display:flex;align-items:center;gap:10px}.logo span{color:#F58AA0}
+.logo i{width:38px;height:38px;border-radius:50%;border:2px solid #fff;display:flex;align-items:center;justify-content:center;font-style:normal;font-size:18px}
+.links{display:flex;gap:22px;flex-wrap:wrap}.links a{color:#fff;text-decoration:none;font-weight:700;font-size:15px;opacity:.85}.links a.on{opacity:1;border-bottom:2px solid var(--pink)}
+.right{display:flex;align-items:center;gap:12px}
+.lang{border:1px solid #fff5;border-radius:99px;padding:3px;display:flex}.lang button{border:0;background:transparent;color:#fff;border-radius:99px;padding:6px 14px;font:inherit;cursor:pointer}.lang button.on{background:#fff;color:var(--navy);font-weight:700}
+.cta{background:var(--pink);color:#fff;border:0;border-radius:99px;padding:10px 24px;font:inherit;font-weight:700;cursor:pointer}
+.hero{background:var(--soft);text-align:center;padding:28px 16px 36px}.hero small{color:var(--pink);font-weight:700}
+.hero h1{font-size:clamp(34px,7vw,56px);margin:4px 0;color:var(--navy)}.hero p{margin:0 0 14px;color:var(--mid)}
+.pill{display:inline-flex;align-items:center;gap:8px;background:#fff;border:1px solid var(--line);border-radius:99px;padding:6px 18px;font-size:14px;font-weight:700;font-family:Calibri,sans-serif}.pill i{width:9px;height:9px;border-radius:50%;background:#2fbf71}
+main{max-width:1100px;margin:0 auto;padding:36px 16px 48px}
+.tabs{display:flex;max-width:620px;margin:0 auto 28px;background:#fff;border:2px solid var(--navy);border-radius:99px;padding:4px}
+.tabs button{flex:1;border:0;background:transparent;border-radius:99px;padding:12px 8px;font:inherit;font-weight:700;color:var(--mid);cursor:pointer}.tabs button.on{background:var(--navy);color:#fff}
+.panel{display:none}.panel.on{display:block}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:24px}@media(max-width:760px){.cols{grid-template-columns:1fr}}
+.card{background:#fff;border-radius:24px;padding:26px;box-shadow:0 6px 24px #0f1b3d14}
+.card h2{display:flex;align-items:center;gap:12px;font-size:22px;margin:0 0 14px}.card h2 b{background:var(--soft);color:var(--pink);border-radius:12px;padding:2px 12px;font-size:14px}
+label{display:block;font-weight:700;margin:12px 0 6px}
+input,select{width:100%;padding:12px 16px;border:1px solid var(--line);border-radius:99px;font:inherit;background:#fff;color:var(--ink)}
+.two{display:grid;grid-template-columns:1.2fr 1fr;gap:12px}
+.go{display:block;margin:26px auto 0;min-width:260px;background:var(--pink);color:#fff;border:0;border-radius:99px;padding:14px 30px;font:inherit;font-weight:700;font-size:17px;cursor:pointer}
+.signs{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}@media(max-width:760px){.signs{grid-template-columns:repeat(2,1fr)}}
+.sg{background:#fff;border-radius:20px;padding:18px;text-align:center;border:2px solid transparent}.sg.me{border-color:var(--pink)}
+.sg b{display:block;font-size:20px}.sg span{font-size:13px;color:var(--mid)}
+.res{display:grid;grid-template-columns:280px 1fr;gap:28px;align-items:center}@media(max-width:700px){.res{grid-template-columns:1fr}}
+.res svg{width:100%;max-width:280px;margin:auto;display:block}
+.tag{display:inline-block;background:var(--pink);color:#fff;border-radius:99px;padding:2px 14px;margin-right:8px;font-size:14px}
+.empty{text-align:center;color:var(--mid)}
+footer{text-align:center;color:var(--mid);font-size:14px;padding:0 16px 24px}
+</style>
+</head>
+<body>
+<nav class="top">
+ <div class="logo"><i>✋</i>PalmVision <span>AI</span></div>
+ <div class="links"><a href="#" class="on"></a><a href="#"></a><a href="#"></a><a href="#"></a></div>
+ <div class="right"><div class="lang"><button id="en">EN</button><button id="km" class="on">ខ្មែរ</button></div><button class="cta" id="cta"></button></div>
+</nav>
+<section class="hero"><small id="kick"></small><h1 id="h"></h1><p id="sub"></p><span class="pill"><i></i><span id="clock"></span></span></section>
+<main>
+ <div class="tabs"><button></button><button></button><button></button></div>
+ <div class="panel on" id="p0"></div><div class="panel" id="p1"></div><div class="panel" id="p2"></div>
+</main>
+<footer id="ft"></footer>
+<script>const Z=[["Capricorn","មករា","earth",1222,"22 Dec – 19 Jan","Disciplined and patient.","អត់ធ្មត់ និងមានវិន័យ"],
+["Aquarius","កុម្ភៈ","air",120,"20 Jan – 18 Feb","Original and independent.","ច្នៃប្រឌិត និងឯករាជ្យ"],
+["Pisces","មីន","water",219,"19 Feb – 20 Mar","Gentle and imaginative.","ទន់ភ្លន់ និងមានគំនិតច្នៃប្រឌិត"],
+["Aries","មេស","fire",321,"21 Mar – 19 Apr","Brave and energetic.","ក្លាហាន និងសកម្ម"],
+["Taurus","ឧសភ","earth",420,"20 Apr – 20 May","Steady and reliable.","ស្ថិតស្ថេរ និងទុកចិត្តបាន"],
+["Gemini","មិថុនា","air",521,"21 May – 20 Jun","Curious and sociable.","ចង់ដឹង និងចូលចិត្តសង្គម"],
+["Cancer","កក្កដា","water",621,"21 Jun – 22 Jul","Caring and protective.","យកចិត្តទុកដាក់ និងការពារអ្នកដទៃ"],
+["Leo","សីហា","fire",723,"23 Jul – 22 Aug","Confident and generous.","ជឿជាក់ និងសប្បុរស"],
+["Virgo","កញ្ញា","earth",823,"23 Aug – 22 Sep","Careful and practical.","ប្រុងប្រយ័ត្ន និងប្រាកដនិយម"],
+["Libra","តុលា","air",923,"23 Sep – 22 Oct","Fair and friendly.","យុត្តិធម៌ និងរួសរាយ"],
+["Scorpio","វិច្ឆិកា","water",1023,"23 Oct – 21 Nov","Focused and determined.","ផ្តោតអារម្មណ៍ និងមោះមុត"],
+["Sagittarius","ធ្នូ","fire",1122,"22 Nov – 21 Dec","Free and optimistic.","សេរី និងសុទិដ្ឋិនិយម"]];
+const EL={fire:["Fire","ភ្លើង"],earth:["Earth","ដី"],air:["Air","ខ្យល់"],water:["Water","ទឹក"]};
+const WHEEL=[3,4,5,6,7,8,9,10,11,0,1,2];
+const PROV=[["Phnom Penh","ភ្នំពេញ"],["Siem Reap","សៀមរាប"],["Battambang","បាត់ដំបង"],["Kampong Cham","កំពង់ចាម"],["Kandal","កណ្តាល"],["Kampot","កំពត"],["Preah Sihanouk","ព្រះសីហនុ"],["Kep","កែប"],["Kratie","ក្រចេះ"],["Other","ផ្សេងៗ"]];
+const TX={km:{nav:["ផែនទីកំណើត","រាសីទាំង១២","ស្លាយ ៨","ឯកសារ"],cta:"ចាប់ផ្តើម",kick:"បច្ចេកវិទ្យាផែនទីកំណើត",h:"ផែនទីកំណើត",sub:"បញ្ចូលព័ត៌មានកំណើត ដើម្បីស្គាល់រាសី និងធាតុរបស់អ្នក",tabs:["ព័ត៌មានលម្អិត","រាសីទាំង១២","លទ្ធផល"],p:"ព័ត៌មានរបស់អ្នក",name:"ឈ្មោះ:",ph:"បញ្ចូលឈ្មោះ / Enter name",date:"ថ្ងៃខែឆ្នាំកំណើត",time:"ម៉ោង",place:"ទីកន្លែងកំណើត",sel:"-- ជ្រើសរើស --",go:"មើលផែនទីរបស់ខ្ញុំ",sign:"រាសី",el:"ធាតុ",empty:"សូមបំពេញព័ត៌មាន រួចចុច «មើលផែនទីរបស់ខ្ញុំ»",hello:"សួស្តី",why:"ហេតុអ្វីត្រូវមានផែនទីនេះ",note:"គំរូនេះគណនាតែរាសីព្រះអាទិត្យ។ លទ្ធផលជាការណែនាំប៉ុណ្ណោះ។",ft:"PalmVision AI · ដោយ Bun Nat (Butnat)"},
+en:{nav:["Birth Chart","12 Signs","8 Slides","Files"],cta:"Get started",kick:"BIRTH CHART TECHNOLOGY",h:"Birth Chart",sub:"Enter your birth details to find your sign and element",tabs:["Details","12 Signs","Result"],p:"Your details",name:"Name:",ph:"Enter name",date:"Date of birth",time:"Time",place:"Place of birth",sel:"-- Select --",go:"Show my chart",sign:"Sign",el:"Element",empty:"Fill in the form, then press “Show my chart”",hello:"Hello",why:"Why this chart",note:"Prototype: only the Sun sign is calculated. Results are for guidance only.",ft:"PalmVision AI · by Bun Nat (Butnat)"}};
+let L="km",cur=null,tab=0;const $=id=>document.getElementById(id);
+const signOf=(m,d)=>{const k=m*100+d;if(k<120||k>=1222)return 0;let r=1;for(let i=1;i<12;i++)if(Z[i][3]<=k)r=i;return r};
+function wheel(i){let h='';const p=a=>[100*Math.cos(a*Math.PI/180),100*Math.sin(a*Math.PI/180)];
+ for(let n=0;n<12;n++){const[a,b]=[p((n-3)*30),p((n-2)*30)];h+=`<path d="M0 0L${a[0]} ${a[1]}A100 100 0 0 1 ${b[0]} ${b[1]}Z" fill="${n==i?'#F25C7A':n%2?'#C9D6F5':'#E3EAFB'}" stroke="#8FA6D9"/>`}
+ return h+'<circle r="34" fill="#0F1B3D"/><text y="7" text-anchor="middle" fill="#fff" font-size="18">☼</text>'}
+function render(){const t=TX[L],k=L=="km"?1:0;document.documentElement.lang=L;
+ $('km').className=L=="km"?"on":"";$('en').className=L=="en"?"on":"";
+ [...document.querySelectorAll('.links a')].forEach((a,i)=>a.textContent=t.nav[i]);
+ $('cta').textContent=t.cta;$('kick').textContent=t.kick;$('h').textContent=t.h;$('sub').textContent=t.sub;$('ft').textContent=t.ft;
+ [...document.querySelectorAll('.tabs button')].forEach((b,i)=>{b.textContent=t.tabs[i];b.className=i==tab?'on':''});
+ [...document.querySelectorAll('.panel')].forEach((p,i)=>p.className='panel'+(i==tab?' on':''));
+ const keep={n:$('nm')&&$('nm').value,d:$('dt')&&$('dt').value,t:$('tm')&&$('tm').value,p:$('pl')&&$('pl').value};
+ $('p0').innerHTML=`<div class="card" style="max-width:640px;margin:auto"><h2><b>01</b>${t.p}</h2><label>${t.name}</label><input id="nm" placeholder="${t.ph}">
+ <div class="two"><div><label>${t.date}</label><input id="dt" type="date"></div><div><label>${t.time}</label><input id="tm" type="time"></div></div>
+ <label>${t.place}</label><select id="pl"><option value="">${t.sel}</option>${PROV.map(p=>`<option value="${p[k]}">${p[k]}</option>`).join('')}</select>
+ <button class="go" id="go">${t.go}</button></div>`;
+ if(keep.n!=null){$('nm').value=keep.n;$('dt').value=keep.d;$('tm').value=keep.t;$('pl').value=keep.p}
+ $('go').onclick=()=>{const d=$('dt').value;if(!d){$('dt').focus();return}const[,m,dd]=d.split('-').map(Number);cur={i:signOf(m,dd),n:$('nm').value,t:$('tm').value,p:$('pl').value};tab=2;render()};
+ $('p1').innerHTML=`<div class="signs">${Z.map((z,i)=>`<div class="sg${cur&&cur.i==i?' me':''}"><b>${z[k]}</b><span>${z[4]}</span><br><span>${EL[z[2]][k]}</span></div>`).join('')}</div>`;
+ if(!cur)$('p2').innerHTML=`<div class="card empty">${t.empty}</div>`;
+ else{const z=Z[cur.i];$('p2').innerHTML=`<div class="card res"><svg viewBox="-110 -110 220 220">${wheel(WHEEL.indexOf(cur.i))}</svg><div><h2 style="margin:0 0 8px">${t.hello}${cur.n?' '+cur.n.replace(/</g,'&lt;'):''}</h2>
+ <p><span class="tag">${t.sign}</span>${z[k]}</p><p><span class="tag">${t.el}</span>${EL[z[2]][k]}</p><p>${z[5+k]}</p><p style="color:#1E3A74;font-size:14px">${[cur.p,cur.t].filter(Boolean).join(' · ')}</p><p style="color:#1E3A74;font-size:14px">${t.note}</p></div></div>`}}
+$('km').onclick=()=>{L="km";render()};$('en').onclick=()=>{L="en";render()};
+document.querySelectorAll('.tabs button').forEach((b,i)=>b.onclick=()=>{tab=i;render()});
+document.querySelectorAll('.links a').forEach((a,i)=>{if(i<2)a.onclick=e=>{e.preventDefault();tab=i;render()}});
+$('cta').onclick=()=>{tab=0;render();window.scrollTo({top:0,behavior:'smooth'})};
+const clock=()=>{$('clock').textContent=new Date().toLocaleString('en-US',{weekday:'long',year:'numeric',month:'long',day:'numeric',hour:'2-digit',minute:'2-digit',second:'2-digit'}).replace(/(\d{4}),/,'$1 at')};
+clock();setInterval(clock,1000);render();
+</script>
+</body>
+</html>
